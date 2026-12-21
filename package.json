@@ -1,0 +1,10 @@
+{
+  "name": "friends-feed",
+  "private": true,
+  "description": "Phase 1 prototype: friends' interest feeds combined into one feed with matching",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "sync": "node scripts/sync.mjs",
+    "serve": "python3 -m http.server 8010 --bind 127.0.0.1"
+  }
+}

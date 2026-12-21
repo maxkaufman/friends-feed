@@ -1,6 +1,8 @@
 // Friends feed prototype: reads feeds/index.json (written by scripts/sync.mjs) and every feed it lists.
 // Views (hash routes): #/ feed, #/people, #/p/<handle>, #/matches, #/m/<a>/<b>, #/recap
 import { matchPeople } from './match.js';
+import { matchImage, recapImage, shareCanvas } from './share.js';
+import config from './config.js';
 
 const INTERESTS = {
   running: ['🏃', 'Running'], cycling: ['🚴', 'Cycling'], swimming: ['🏊', 'Swimming'], lifting: ['🏋️', 'Lifting'],
@@ -160,11 +162,11 @@ function viewMatch(a, b) {
       <div class="detail">match across ${m.sharedInterests.length} shared interest${m.sharedInterests.length === 1 ? '' : 's'}</div>
       <ul class="reasons">${m.reasons.map(r => `<li>${r.emoji} ${esc(r.text)}</li>`).join('') || '<li>Nothing in common yet. Add more to your feeds!</li>'}</ul>
       ${m.parts.length ? `<h3>Breakdown</h3>${m.parts.map(x => `<div class="stat" style="text-align:left;margin:8px 0">${esc(x.label)}<div class="bar"><i style="width:${Math.round(x.value * 100)}%"></i></div></div>`).join('')}` : ''}
-      <div class="row"><button class="btn" data-share="${esc(a)}/${esc(b)}">Copy share text</button><a class="btn ghost" href="#/matches">All matches</a></div>
+      <div class="row"><button class="btn" data-share-img="${esc(a)}/${esc(b)}">Share image</button><button class="btn ghost" data-share="${esc(a)}/${esc(b)}">Copy text</button><a class="btn ghost" href="#/matches">All matches</a></div>
     </div>`;
 }
 
-function viewRecap() {
+function recapData() {
   const end = today(), start = new Date(end - 6 * 864e5);
   const inRange = (m, s, e) => { const d = parseDate(m.date); return d >= s && d <= new Date(+e + 864e5); };
   const people = visible();
@@ -172,10 +174,16 @@ function viewRecap() {
   if (!people.some(p => p.moments.some(m => inRange(m, s, end)))) { s = new Date(end - 29 * 864e5); title = 'Last 30 days'; }
   const blocks = people.map(p => ({ p, ms: p.moments.filter(m => inRange(m, s, end)) })).filter(x => x.ms.length).sort((x, y) => y.ms.length - x.ms.length);
   const fmt = d => d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
-  return `<h2>${title}</h2><p class="detail">${fmt(s)} – ${fmt(end)} · ${blocks.reduce((n, x) => n + x.ms.length, 0)} moments from ${blocks.length} friend${blocks.length === 1 ? '' : 's'}</p>
+  return { title, range: `${fmt(s)} – ${fmt(end)}`, blocks };
+}
+
+function viewRecap() {
+  const { title, range, blocks } = recapData();
+  return `<h2>${title}</h2><p class="detail">${range} · ${blocks.reduce((n, x) => n + x.ms.length, 0)} moments from ${blocks.length} friend${blocks.length === 1 ? '' : 's'}</p>
     ${blocks.map(({ p, ms }) => `<div class="card recap-person"><div class="person-head">${avatar(p)}<div class="title">${esc(p.person.name)}</div></div>
       <ul>${ms.slice(0, 8).map(m => `<li>${label(m.interest || '')[0]} ${esc(m.title)}</li>`).join('')}</ul>
-      ${ms.length > 8 ? `<div class="detail">+${ms.length - 8} more</div>` : ''}</div>`).join('') || '<p class="empty">Quiet stretch. Nobody posted anything new.</p>'}`;
+      ${ms.length > 8 ? `<div class="detail">+${ms.length - 8} more</div>` : ''}</div>`).join('') || '<p class="empty">Quiet stretch. Nobody posted anything new.</p>'}
+    ${blocks.length ? '<div class="row"><button class="btn" data-share-recap>Share recap image</button></div>' : ''}`;
 }
 
 // ---------- router ----------
@@ -194,6 +202,17 @@ document.addEventListener('click', async e => {
   const f = e.target.closest('[data-f]');
   if (f) { state.filter[f.dataset.f] = f.dataset.v || null; state.limit = 40; render(); return; }
   if (e.target.closest('[data-more]')) { state.limit += 40; render(); return; }
+  const img = e.target.closest('[data-share-img]');
+  if (img) {
+    const [a, b] = img.dataset.shareImg.split('/'); const A = state.byHandle[a], B = state.byHandle[b];
+    const how = await shareCanvas(matchImage(A, B, matchPeople(A, B)), `match-${a}-${b}.png`, `${A.person.name} & ${B.person.name}`);
+    if (how === 'downloaded') toast('Image saved'); return;
+  }
+  if (e.target.closest('[data-share-recap]')) {
+    const r = recapData();
+    const how = await shareCanvas(recapImage(r.title, r.range, r.blocks, i => label(i || '')[0]), 'recap.png', `${r.title} on friends feed`);
+    if (how === 'downloaded') toast('Image saved'); return;
+  }
   const share = e.target.closest('[data-share]');
   if (share) {
     const [a, b] = share.dataset.share.split('/'); const m = matchPeople(state.byHandle[a], state.byHandle[b]);
@@ -212,4 +231,23 @@ try { await load(); } catch (err) {
   throw err;
 }
 document.getElementById('showDemo').checked = state.showDemo;
+setupAnalytics();
 render();
+
+// ---------- optional analytics (GoatCounter), see config.js ----------
+function setupAnalytics() {
+  const me = new URLSearchParams(location.search).get('me');
+  if (me && /^[a-z0-9-]+$/.test(me)) { localStorage.setItem('ff-visitor', me); if (state.byHandle[me]) { state.me = me; localStorage.setItem('ff-me', me); } }
+  const code = config.analytics?.goatcounter;
+  if (!code || !/^[a-z0-9-]+$/.test(code)) return;
+  window.goatcounter = { no_onload: true };
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js'; s.dataset.goatcounter = `https://${code}.goatcounter.com/count`;
+  s.onload = () => {
+    const count = () => window.goatcounter.count({ path: '/' + (location.hash.replace(/^#\/?/, '').split('/')[0] || 'feed') });
+    const who = localStorage.getItem('ff-visitor');
+    if (who) window.goatcounter.count({ path: `/who/${who}`, title: 'visit', event: true });
+    count(); window.addEventListener('hashchange', count);
+  };
+  document.head.append(s);
+}
