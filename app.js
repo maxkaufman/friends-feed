@@ -199,7 +199,7 @@ function recapData() {
 
 function viewRecap() {
   const { title, range, blocks } = recapData();
-  return `<h2>${title}</h2><p class="detail">${range} · ${blocks.reduce((n, x) => n + x.ms.length, 0)} moments from ${blocks.length} friend${blocks.length === 1 ? '' : 's'}</p>
+  return `<h2>${title}</h2><p class="detail">${range} · ${(n => `${n} moment${n === 1 ? '' : 's'}`)(blocks.reduce((n, x) => n + x.ms.length, 0))} from ${blocks.length} friend${blocks.length === 1 ? '' : 's'}</p>
     ${blocks.map(({ p, ms }) => `<div class="card recap-person"><div class="person-head">${avatar(p)}<div class="title">${esc(p.person.name)}</div></div>
       <ul>${ms.slice(0, 8).map(m => `<li>${label(m.interest || '')[0]} ${esc(m.title)}</li>`).join('')}</ul>
       ${ms.length > 8 ? `<div class="detail">+${ms.length - 8} more</div>` : ''}</div>`).join('') || '<p class="empty">Quiet stretch. Nobody posted anything new.</p>'}
