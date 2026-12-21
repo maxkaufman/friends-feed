@@ -22,6 +22,7 @@ friends.json ──> scripts/sync.mjs ──> feeds/<handle>.json + feeds/index.
   copy if a site is down, and writes `feeds/index.json`.
 - `match.js`: the matching logic, a pure function (30% shared interests, 30% how close your numbers are,
   40% shared taste).
+- `scripts/add-friend.mjs`: `node scripts/add-friend.mjs <feed-url>` validates a feed, adds it to `friends.json` and syncs.
 - `docs/FEED_FORMAT.md`: the feed.json format. `docs/ONBOARDING.md`: how a friend joins.
 
 ## Run locally
