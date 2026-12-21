@@ -4,7 +4,7 @@
 // Every point of the score comes with a human reason, so the card can explain itself.
 
 const EMOJI = { running: '🏃', cycling: '🚴', swimming: '🏊', lifting: '🏋️', sleep: '😴', films: '🎬', tv: '📺',
-  books: '📚', music: '🎧', gaming: '🎮', travel: '✈️', food: '🍜', places: '📍' };
+  books: '📚', music: '🎧', gaming: '🎮', travel: '✈️', food: '🍜', places: '📍', fitness: '💪' };
 const NAMES = { running: 'running', cycling: 'cycling', swimming: 'swimming', lifting: 'lifting', sleep: 'sleep',
   films: 'films', tv: 'TV', books: 'books', music: 'music', gaming: 'gaming', travel: 'travel', food: 'food', places: 'places' };
 
@@ -92,7 +92,14 @@ export function matchPeople(A, B) {
   const otherPlaces = places.filter(p => !bothLived.includes(p));
   if (bothLived.length) reasons.push({ weight: 1.8, emoji: '🏠', text: `Both lived in ${list(bothLived)}` });
   if (otherPlaces.length) reasons.push({ weight: 1.2, emoji: '📍', text: `Both have been to ${list(otherPlaces)}` });
-  const tasteCount = games.length + films.length + books.length + music.length + food.length + places.length + bothLived.length;
+  // Countries: from taste.countries and from the country of every place.
+  const countriesOf = P => new Map([...(P.taste?.countries || []).map(c => c.country), ...(P.taste?.places || []).map(c => c.country)]
+    .filter(Boolean).map(c => [norm(c), c]));
+  const ca = countriesOf(A), cb = countriesOf(B);
+  const placeCountries = new Set(places.map(p => norm(p.a.country)));
+  const countries = [...ca.keys()].filter(k => cb.has(k) && k !== 'united states' && !placeCountries.has(k)).map(k => ({ name: ca.get(k) }));
+  if (countries.length) reasons.push({ weight: 1.1, emoji: '🌍', text: `Both have been to ${list(countries)}` });
+  const tasteCount = Math.ceil(countries.length / 2) + games.length + films.length + books.length + music.length + food.length + places.length + bothLived.length;
   const taste = Math.min(1, tasteCount / 5);
 
   // Shared interests with nothing numeric to compare still count.

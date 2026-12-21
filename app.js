@@ -5,7 +5,7 @@ import { matchPeople } from './match.js';
 const INTERESTS = {
   running: ['🏃', 'Running'], cycling: ['🚴', 'Cycling'], swimming: ['🏊', 'Swimming'], lifting: ['🏋️', 'Lifting'],
   sleep: ['😴', 'Sleep'], films: ['🎬', 'Films'], tv: ['📺', 'TV'], books: ['📚', 'Books'], music: ['🎧', 'Music'],
-  gaming: ['🎮', 'Gaming'], travel: ['✈️', 'Travel'], food: ['🍜', 'Food'], places: ['📍', 'Places'],
+  gaming: ['🎮', 'Gaming'], travel: ['✈️', 'Travel'], food: ['🍜', 'Food'], places: ['📍', 'Places'], fitness: ['💪', 'Fitness'],
 };
 const KINDS = { pr: 'PR', milestone: 'Milestone', streak: 'Streak', new_place: 'New place', activity: 'Session', recap: 'Recap', log: 'Logged' };
 const COLORS = ['#e4572e', '#2e86ab', '#3a9d5d', '#8e5ccf', '#d4a017', '#c2417a', '#1f9e9e', '#6b7a2e'];
@@ -117,7 +117,7 @@ function viewPerson(handle) {
   return `
     <div class="person-head">${avatar(p, true)}<div>
       <div class="name">${esc(p.person.name)} ${p.demo ? '<span class="demo-badge">demo</span>' : ''}</div>
-      <div class="detail">${esc(p.person.tagline || '')}${p.person.home_city ? ` · ${esc(p.person.home_city)}` : ''}</div>
+      <div class="detail">${[p.person.tagline, p.person.home_city].filter(Boolean).map(esc).join(' · ')}</div>
       ${site ? `<div class="detail"><a href="${esc(site)}" target="_blank" rel="noopener">${esc(site.replace(/^https?:\/\//, ''))} ↗</a></div>` : ''}
     </div></div>
     ${state.me && state.me !== handle ? `<div class="row" style="justify-content:flex-start"><a class="btn" href="#/m/${esc(state.me)}/${esc(handle)}">Compare with ${esc(state.byHandle[state.me]?.person.name || 'me')}</a></div>` : ''}

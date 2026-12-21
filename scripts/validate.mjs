@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 
 export const KNOWN_INTERESTS = [
   'running', 'cycling', 'swimming', 'lifting', 'sleep', 'films', 'tv', 'books',
-  'music', 'gaming', 'travel', 'food', 'places',
+  'music', 'gaming', 'travel', 'food', 'places', 'fitness',
 ];
 export const MOMENT_KINDS = ['pr', 'milestone', 'streak', 'new_place', 'activity', 'recap', 'log'];
 export const PLACE_KINDS = ['lived', 'visited'];

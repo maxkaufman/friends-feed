@@ -43,7 +43,7 @@ Rules:
 
 An object keyed by interest id. Known ids (use these when they fit, so matching works):
 `running`, `cycling`, `swimming`, `lifting`, `sleep`, `films`, `tv`, `books`, `music`, `gaming`,
-`travel`, `food`. Any other id is fine too; it just won't be compared across people.
+`travel`, `food`, `places`, `fitness` (general training: workout streaks). Any other id is fine too; it just won't be compared across people.
 
 Each interest:
 
@@ -81,12 +81,14 @@ Lists used to find overlap between people. Lowercase is not required; matching n
   "games":  [{ "title": "Rocket League", "hours": 420 }],
   "places": [{ "city": "Madrid", "country": "Spain", "kind": "lived" },
              { "city": "Tokyo", "country": "Japan", "kind": "visited" }],
-  "food":   [{ "name": "Joe's Pizza", "city": "New York", "rank": 1 }]
+  "food":   [{ "name": "Joe's Pizza", "city": "New York", "rank": 1 }],
+  "countries": [{ "country": "Japan" }],
+  "us_states": [{ "state": "Colorado" }]
 }
 ```
 
 `places[].kind` is `lived` or `visited`. Ratings are 0 to 5 (halves allowed).
-The `gaming` interest's titles go in `taste.games`; places you've been go in `taste.places` (there is no `places` interest).
+The `gaming` interest's titles go in `taste.games`; places you've been go in `taste.places` (a `places` interest is optional, for stats about where you've lived).
 
 ## moments
 
