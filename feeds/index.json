@@ -1,6 +1,12 @@
 {
- "synced": "2026-12-21T03:44:17.948Z",
+ "synced": "2026-12-21T03:45:30.255Z",
  "friends": [
+  {
+   "handle": "max",
+   "file": "feeds/max.json",
+   "demo": false,
+   "source": "https://max-kaufman.com/feed.json"
+  },
   {
    "handle": "demo-ava",
    "file": "feeds/demo-ava.json",

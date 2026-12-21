@@ -1,0 +1,1405 @@
+{
+ "version": "0.1",
+ "person": {
+  "handle": "max",
+  "name": "Max Kaufman",
+  "site": "https://max-kaufman.com",
+  "home_city": "Needham, Massachusetts"
+ },
+ "updated": "2026-12-14",
+ "generator": "tools/build_feed.py",
+ "interests": {
+  "running": {
+   "label": "Running",
+   "source": "garmin+strava",
+   "since": "2023-07-29",
+   "stats": {
+    "mile_pr_s": 348,
+    "5k_pr_s": 1382,
+    "half_pr_s": 6530,
+    "marathon_pr_s": 15492,
+    "miles_last_90d": 109,
+    "runs_last_90d": 26,
+    "longest_run_mi": 26.2,
+    "total_runs": 265,
+    "total_mi": 1051.9
+   },
+   "highlights": [
+    "1 mile 5:48 (Jun 10, 2024)",
+    "5K 23:02 (May 5, 2025)",
+    "Half marathon 1:48:50 (Oct 20, 2024)",
+    "Marathon 4:18:12 (Oct 15, 2023)"
+   ],
+   "url": "https://max-kaufman.com/#health"
+  },
+  "cycling": {
+   "label": "Cycling",
+   "source": "garmin+strava",
+   "since": "2024-07-29",
+   "url": "https://max-kaufman.com/#health",
+   "stats": {
+    "miles_last_90d": 4.8,
+    "rides_last_90d": 11,
+    "total_rides": 51,
+    "total_mi": 86.9
+   }
+  },
+  "swimming": {
+   "label": "Swimming",
+   "source": "garmin",
+   "since": "2024-08-10",
+   "url": "https://max-kaufman.com/#health",
+   "stats": {
+    "swims_last_90d": 4,
+    "total_swims": 24
+   }
+  },
+  "lifting": {
+   "label": "Lifting",
+   "source": "hevy",
+   "since": "2022-08-22",
+   "stats": {
+    "bench_1rm_lb": 305,
+    "sessions_last_90d": 30,
+    "total_sessions": 285,
+    "bench_sessions": 136,
+    "pullups_max": 14
+   },
+   "url": "https://max-kaufman.com/#lifting",
+   "highlights": [
+    "Bench 305 lb single (Jun 23, 2026)",
+    "14 pull-ups (Nov 29, 2026)"
+   ],
+   "note": "Upper body only, by choice."
+  },
+  "fitness": {
+   "label": "Fitness",
+   "stats": {
+    "active_days": 516
+   },
+   "url": "https://max-kaufman.com/#lifting",
+   "note": "Days with a run, ride, swim or lifting session."
+  },
+  "sleep": {
+   "label": "Sleep",
+   "source": "garmin",
+   "since": "2025-02-01",
+   "url": "https://max-kaufman.com/#sleep",
+   "stats": {
+    "avg_sleep_min_90d": 488,
+    "avg_bedtime": "23:34",
+    "avg_score_90d": 80,
+    "nights_tracked": 639,
+    "longest_7h_streak": 31
+   },
+   "highlights": [
+    "Longest night 10h 39m (Oct 24, 2026)",
+    "Best score 99"
+   ]
+  },
+  "gaming": {
+   "label": "Gaming",
+   "source": "self",
+   "url": "https://max-kaufman.com/#gaming",
+   "stats": {
+    "games_played": 5
+   },
+   "highlights": [
+    "League of Legends: peak Master (S2023 Split 2)",
+    "Rocket League: peak Diamond (2v2 · 884 MMR · Season 11)",
+    "Age of Empires II: peak 1256 (Quick Play Team · Elo)",
+    "Hearthstone Battlegrounds: peak 9,758 (Peak rating (MMR))",
+    "Chess: peak 1198 (Rapid · Jul 2023)"
+   ]
+  },
+  "travel": {
+   "label": "Travel",
+   "source": "self",
+   "url": "https://max-kaufman.com/#travel",
+   "stats": {
+    "countries": 24,
+    "us_states": 22
+   },
+   "highlights": [
+    "24 countries",
+    "22 of 50 US states"
+   ]
+  },
+  "places": {
+   "label": "Places I've lived",
+   "source": "self",
+   "url": "https://max-kaufman.com/#lived",
+   "stats": {
+    "cities_lived": 7
+   }
+  }
+ },
+ "taste": {
+  "games": [
+   {
+    "title": "League of Legends",
+    "platform": "Solo/Duo · NA",
+    "peak": "Master",
+    "peak_when": "S2023 Split 2",
+    "now": "Emerald 2"
+   },
+   {
+    "title": "Rocket League",
+    "platform": "Epic",
+    "peak": "Diamond",
+    "peak_when": "2v2 · 884 MMR · Season 11",
+    "now": "Platinum III"
+   },
+   {
+    "title": "Age of Empires II",
+    "platform": "DE · Steam",
+    "peak": "1256",
+    "peak_when": "Quick Play Team · Elo"
+   },
+   {
+    "title": "Hearthstone Battlegrounds",
+    "platform": "Solo",
+    "peak": "9,758",
+    "peak_when": "Peak rating (MMR)"
+   },
+   {
+    "title": "Chess",
+    "platform": "Chess.com · maxk1757",
+    "peak": "1198",
+    "peak_when": "Rapid · Jul 2023",
+    "now": "883"
+   }
+  ],
+  "places": [
+   {
+    "city": "Needham",
+    "region": "Massachusetts",
+    "country": "United States",
+    "kind": "lived"
+   },
+   {
+    "city": "Richmond",
+    "region": "Virginia",
+    "country": "United States",
+    "kind": "lived"
+   },
+   {
+    "city": "Denver",
+    "region": "Colorado",
+    "country": "United States",
+    "kind": "lived"
+   },
+   {
+    "city": "Syracuse",
+    "region": "New York",
+    "country": "United States",
+    "kind": "lived"
+   },
+   {
+    "city": "Nashville",
+    "region": "Tennessee",
+    "country": "United States",
+    "kind": "lived"
+   },
+   {
+    "city": "Madrid",
+    "country": "Spain",
+    "kind": "lived"
+   },
+   {
+    "city": "Utah",
+    "region": "USA",
+    "country": "United States",
+    "kind": "lived"
+   }
+  ],
+  "countries": [
+   {
+    "country": "Aruba"
+   },
+   {
+    "country": "Bahamas"
+   },
+   {
+    "country": "Canada"
+   },
+   {
+    "country": "Colombia"
+   },
+   {
+    "country": "Costa Rica"
+   },
+   {
+    "country": "Croatia"
+   },
+   {
+    "country": "Czechia"
+   },
+   {
+    "country": "England"
+   },
+   {
+    "country": "France"
+   },
+   {
+    "country": "Germany"
+   },
+   {
+    "country": "Greece"
+   },
+   {
+    "country": "Iceland"
+   },
+   {
+    "country": "Israel"
+   },
+   {
+    "country": "Italy"
+   },
+   {
+    "country": "Jamaica"
+   },
+   {
+    "country": "Mexico"
+   },
+   {
+    "country": "Netherlands"
+   },
+   {
+    "country": "Puerto Rico"
+   },
+   {
+    "country": "Scotland"
+   },
+   {
+    "country": "South Africa"
+   },
+   {
+    "country": "Spain"
+   },
+   {
+    "country": "Tanzania"
+   },
+   {
+    "country": "USA"
+   },
+   {
+    "country": "Zimbabwe"
+   }
+  ],
+  "us_states": [
+   {
+    "state": "California"
+   },
+   {
+    "state": "Colorado"
+   },
+   {
+    "state": "Connecticut"
+   },
+   {
+    "state": "Florida"
+   },
+   {
+    "state": "Hawaii"
+   },
+   {
+    "state": "Louisiana"
+   },
+   {
+    "state": "Maine"
+   },
+   {
+    "state": "Maryland"
+   },
+   {
+    "state": "Massachusetts"
+   },
+   {
+    "state": "New Hampshire"
+   },
+   {
+    "state": "New Jersey"
+   },
+   {
+    "state": "New York"
+   },
+   {
+    "state": "North Carolina"
+   },
+   {
+    "state": "Ohio"
+   },
+   {
+    "state": "Oregon"
+   },
+   {
+    "state": "Pennsylvania"
+   },
+   {
+    "state": "Rhode Island"
+   },
+   {
+    "state": "Tennessee"
+   },
+   {
+    "state": "Texas"
+   },
+   {
+    "state": "Utah"
+   },
+   {
+    "state": "Vermont"
+   },
+   {
+    "state": "Virginia"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "id": "run-recap-2026",
+   "date": "2026-12-14",
+   "interest": "running",
+   "kind": "recap",
+   "title": "Ran 299 miles so far in 2026",
+   "detail": "77 runs",
+   "stats": {
+    "distance_mi": 298.6,
+    "runs": 77
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-best-rear-delt-fly-2026-11-29",
+   "date": "2026-11-29",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a rear delt fly best: 50 lb × 8",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 50,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-pull-ups-2026-11-29",
+   "date": "2026-11-29",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Did 14 pull-ups in a set",
+   "detail": "Best set so far",
+   "stats": {
+    "reps": 14
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-v-grip-cable-row-2026-11-14",
+   "date": "2026-11-14",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a V-grip cable row best: 240 lb × 8",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 240,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-cable-curl-2026-11-14",
+   "date": "2026-11-14",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a cable curl best: 180 lb × 8",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 180,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-miles-1000",
+   "date": "2026-11-04",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Passed 1,000 miles run",
+   "detail": "Since Jul 29, 2023",
+   "stats": {
+    "total_mi": 1000
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "ride-count-50",
+   "date": "2026-11-02",
+   "interest": "cycling",
+   "kind": "milestone",
+   "title": "Logged a 50th ride",
+   "stats": {
+    "rides": 50
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "sleep-longest-2026-10-24",
+   "date": "2026-10-24",
+   "interest": "sleep",
+   "kind": "pr",
+   "title": "Slept 10h 39m, a longest night",
+   "stats": {
+    "sleep_min": 639
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "run-count-250",
+   "date": "2026-10-19",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a 250th run",
+   "detail": "4.12 mi that day",
+   "stats": {
+    "runs": 250
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-count-250",
+   "date": "2026-08-26",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a 250th lifting session",
+   "detail": "Push day, 37 min",
+   "stats": {
+    "sessions": 250
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "swim-count-10",
+   "date": "2026-08-02",
+   "interest": "swimming",
+   "kind": "milestone",
+   "title": "Logged a 10th swim",
+   "stats": {
+    "swims": 10
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "sleep-nights-500",
+   "date": "2026-07-15",
+   "interest": "sleep",
+   "kind": "milestone",
+   "title": "Tracked 500 nights of sleep",
+   "stats": {
+    "nights": 500
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "lived-needham-2026-07",
+   "date": "2026-07-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved back to Needham",
+   "detail": "Needham, Massachusetts, living there now",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Needham",
+    "region": "Massachusetts"
+   }
+  },
+  {
+   "id": "lift-bench-305",
+   "date": "2026-06-23",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Benched 305 lb",
+   "detail": "A real single, a new bench PR",
+   "stats": {
+    "weight_lb": 305
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-dumbbell-lateral-raise-2026-06-12",
+   "date": "2026-06-12",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a dumbbell lateral raise best: 25 lb × 7",
+   "detail": "Best set so far, weight per hand",
+   "stats": {
+    "weight_lb": 25,
+    "reps": 7
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-triceps-pushdown-2026-05-18",
+   "date": "2026-05-18",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a triceps pushdown best: 230 lb × 12",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 230,
+    "reps": 12
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-best-dumbbell-incline-curl-2026-05-13",
+   "date": "2026-05-13",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a dumbbell incline curl best: 50 lb × 8",
+   "detail": "Best set so far, weight per hand",
+   "stats": {
+    "weight_lb": 50,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "sleep-best-month-2026-04",
+   "date": "2026-04-30",
+   "interest": "sleep",
+   "kind": "recap",
+   "title": "Averaged an 85 sleep score in April 2026, a best month",
+   "detail": "8h 07m a night",
+   "stats": {
+    "avg_score": 85.2
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "run-count-200",
+   "date": "2026-04-19",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a 200th run",
+   "detail": "4.04 mi that day",
+   "stats": {
+    "runs": 200
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-count-200",
+   "date": "2026-03-05",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a 200th lifting session",
+   "detail": "Lifting day, 37 min",
+   "stats": {
+    "sessions": 200
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "workout-streak-weeks-2025-06-09",
+   "date": "2026-01-04",
+   "interest": "fitness",
+   "kind": "streak",
+   "title": "Worked out 3+ days a week for 30 weeks straight",
+   "detail": "Week of Jun 9, 2025 on",
+   "stats": {
+    "weeks": 30
+   },
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "sleep-streak-7h-2025-12-03",
+   "date": "2026-01-04",
+   "interest": "sleep",
+   "kind": "streak",
+   "title": "Slept 7+ hours 31 nights in a row",
+   "detail": "Dec 3, 2025 to Jan 4, 2026",
+   "stats": {
+    "nights": 31
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "run-recap-2025",
+   "date": "2025-12-31",
+   "interest": "running",
+   "kind": "recap",
+   "title": "Ran 370 miles in 2025",
+   "detail": "104 runs",
+   "stats": {
+    "distance_mi": 370.2,
+    "runs": 104
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-best-dumbbell-biceps-curl-2025-12-29",
+   "date": "2025-12-29",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a dumbbell biceps curl best: 55 lb × 9",
+   "detail": "Best set so far, weight per hand",
+   "stats": {
+    "weight_lb": 55,
+    "reps": 9
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-miles-750",
+   "date": "2025-12-22",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Passed 750 miles run",
+   "detail": "Since Jul 29, 2023",
+   "stats": {
+    "total_mi": 750
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-bench-e1rm-300",
+   "date": "2025-12-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Pushed estimated bench max past 300 lb",
+   "detail": "~306 lb estimated from the best set that month",
+   "stats": {
+    "e1rm_lb": 306
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "sleep-nights-250",
+   "date": "2025-10-20",
+   "interest": "sleep",
+   "kind": "milestone",
+   "title": "Tracked 250 nights of sleep",
+   "stats": {
+    "nights": 250
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "lift-count-150",
+   "date": "2025-10-16",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a 150th lifting session",
+   "detail": "Pull day, 46 min",
+   "stats": {
+    "sessions": 150
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-vo2-high-2025-10-07",
+   "date": "2025-10-07",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Hit a VO2 max of 52.6",
+   "detail": "Highest Garmin estimate so far",
+   "stats": {
+    "vo2max": 52.6
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-best-dumbbell-bench-press-2025-10-01",
+   "date": "2025-10-01",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a dumbbell bench press best: 90 lb × 7",
+   "detail": "Best set so far, weight per hand",
+   "stats": {
+    "weight_lb": 90,
+    "reps": 7
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lived-richmond-2025-09",
+   "date": "2025-09-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Richmond",
+   "detail": "Richmond, Virginia, until Jul 2026",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Richmond",
+    "region": "Virginia"
+   }
+  },
+  {
+   "id": "run-count-150",
+   "date": "2025-08-17",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a 150th run",
+   "detail": "4.03 mi that day",
+   "stats": {
+    "runs": 150
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "sleep-streak-7h-2025-06-16",
+   "date": "2025-07-02",
+   "interest": "sleep",
+   "kind": "streak",
+   "title": "Slept 7+ hours 17 nights in a row",
+   "detail": "Jun 16, 2025 to Jul 2, 2025",
+   "stats": {
+    "nights": 17
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "lived-denver-2025-07",
+   "date": "2025-07-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Denver",
+   "detail": "Denver, Colorado, until Sep 2025",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Denver",
+    "region": "Colorado"
+   }
+  },
+  {
+   "id": "ride-count-25",
+   "date": "2025-06-26",
+   "interest": "cycling",
+   "kind": "milestone",
+   "title": "Logged a 25th ride",
+   "stats": {
+    "rides": 25
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-count-100",
+   "date": "2025-06-24",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a 100th lifting session",
+   "detail": "Pull day, 70 min",
+   "stats": {
+    "sessions": 100
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-miles-500",
+   "date": "2025-05-24",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Passed 500 miles run",
+   "detail": "Since Jul 29, 2023",
+   "stats": {
+    "total_mi": 500
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "sleep-nights-100",
+   "date": "2025-05-14",
+   "interest": "sleep",
+   "kind": "milestone",
+   "title": "Tracked 100 nights of sleep",
+   "stats": {
+    "nights": 100
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "workout-streak-weeks-2025-03-10",
+   "date": "2025-05-11",
+   "interest": "fitness",
+   "kind": "streak",
+   "title": "Worked out 3+ days a week for 9 weeks straight",
+   "detail": "Week of Mar 10, 2025 on",
+   "stats": {
+    "weeks": 9
+   },
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-pr-5k-2025-05-05",
+   "date": "2025-05-05",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran a 23:02 5K",
+   "detail": "5K personal record",
+   "stats": {
+    "time_s": 1382
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lived-needham-2025-05",
+   "date": "2025-05-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved back to Needham",
+   "detail": "Needham, Massachusetts, until Jul 2025",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Needham",
+    "region": "Massachusetts"
+   }
+  },
+  {
+   "id": "lift-best-lat-pulldown-2025-04-13",
+   "date": "2025-04-13",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a lat pulldown best: 250 lb × 8",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 250,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-bench-285",
+   "date": "2025-04-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Benched 285 lb",
+   "stats": {
+    "weight_lb": 285
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "workout-streak-weeks-2025-01-13",
+   "date": "2025-03-02",
+   "interest": "fitness",
+   "kind": "streak",
+   "title": "Worked out 3+ days a week for 7 weeks straight",
+   "detail": "Week of Jan 13, 2025 on",
+   "stats": {
+    "weeks": 7
+   },
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-count-50",
+   "date": "2025-02-19",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a 50th lifting session",
+   "detail": "Pull day, 125 min",
+   "stats": {
+    "sessions": 50
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "run-count-100",
+   "date": "2025-02-17",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a 100th run",
+   "detail": "1.5 mi that day",
+   "stats": {
+    "runs": 100
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "sleep-streak-7h-2025-02-01",
+   "date": "2025-02-14",
+   "interest": "sleep",
+   "kind": "streak",
+   "title": "Slept 7+ hours 14 nights in a row",
+   "detail": "Feb 1, 2025 to Feb 14, 2025",
+   "stats": {
+    "nights": 14
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "workout-streak-days-2025-01-30",
+   "date": "2025-02-13",
+   "interest": "fitness",
+   "kind": "streak",
+   "title": "Worked out 15 days in a row",
+   "detail": "Jan 30, 2025 to Feb 13, 2025, runs, rides, swims and lifts",
+   "stats": {
+    "days": 15
+   },
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "sleep-score-2025-02-09",
+   "date": "2025-02-09",
+   "interest": "sleep",
+   "kind": "pr",
+   "title": "Got a sleep score of 99",
+   "detail": "Best so far, 8h 02m asleep",
+   "stats": {
+    "score": 99,
+    "sleep_min": 482
+   },
+   "source": "garmin",
+   "url": "https://max-kaufman.com/#sleep"
+  },
+  {
+   "id": "lift-bench-e1rm-275",
+   "date": "2025-02-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Pushed estimated bench max past 275 lb",
+   "detail": "~282 lb estimated from the best set that month",
+   "stats": {
+    "e1rm_lb": 282
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "run-recap-2024",
+   "date": "2024-12-31",
+   "interest": "running",
+   "kind": "recap",
+   "title": "Ran 152 miles in 2024",
+   "detail": "45 runs",
+   "stats": {
+    "distance_mi": 152.4,
+    "runs": 45
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lift-best-pec-deck-2024-12-22",
+   "date": "2024-12-22",
+   "interest": "lifting",
+   "kind": "pr",
+   "title": "Hit a pec deck best: 240 lb × 8",
+   "detail": "Best set so far",
+   "stats": {
+    "weight_lb": 240,
+    "reps": 8
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-bench-e1rm-250",
+   "date": "2024-12-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Pushed estimated bench max past 250 lb",
+   "detail": "~270 lb estimated from the best set that month",
+   "stats": {
+    "e1rm_lb": 270
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "run-pr-half-2024-10-20",
+   "date": "2024-10-20",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran a 1:48:50 half marathon",
+   "detail": "Half marathon personal record",
+   "stats": {
+    "time_s": 6530
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "swim-count-1",
+   "date": "2024-08-10",
+   "interest": "swimming",
+   "kind": "milestone",
+   "title": "Logged a first swim",
+   "stats": {
+    "swims": 1
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lived-syracuse-2024-08",
+   "date": "2024-08-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved back to Syracuse",
+   "detail": "Syracuse, New York, until May 2025",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Syracuse",
+    "region": "New York"
+   }
+  },
+  {
+   "id": "ride-count-1",
+   "date": "2024-07-29",
+   "interest": "cycling",
+   "kind": "milestone",
+   "title": "Logged a first ride",
+   "detail": "7 mi",
+   "stats": {
+    "rides": 1
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-pr-mile-2024-06-10",
+   "date": "2024-06-10",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran a 5:48 mile",
+   "detail": "1 mile personal record",
+   "stats": {
+    "time_s": 348
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-count-50",
+   "date": "2024-05-23",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a 50th run",
+   "detail": "3.87 mi that day",
+   "stats": {
+    "runs": 50
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-miles-250",
+   "date": "2024-05-03",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Passed 250 miles run",
+   "detail": "Since Jul 29, 2023",
+   "stats": {
+    "total_mi": 250
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lived-nashville-2024-05",
+   "date": "2024-05-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Nashville",
+   "detail": "Nashville, Tennessee, until Aug 2024",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Nashville",
+    "region": "Tennessee"
+   }
+  },
+  {
+   "id": "workout-streak-days-2024-01-04",
+   "date": "2024-01-10",
+   "interest": "fitness",
+   "kind": "streak",
+   "title": "Worked out 7 days in a row",
+   "detail": "Jan 4, 2024 to Jan 10, 2024, runs, rides, swims and lifts",
+   "stats": {
+    "days": 7
+   },
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-bench-225",
+   "date": "2024-01-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Benched 225 lb",
+   "stats": {
+    "weight_lb": 225
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "run-recap-2023",
+   "date": "2023-12-31",
+   "interest": "running",
+   "kind": "recap",
+   "title": "Ran 231 miles in 2023",
+   "detail": "39 runs, tracked from Jul 29, 2023",
+   "stats": {
+    "distance_mi": 230.8,
+    "runs": 39
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-pr-marathon-2023-10-15",
+   "date": "2023-10-15",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Finished a marathon in 4:18:12",
+   "detail": "Marathon personal record",
+   "stats": {
+    "time_s": 15492
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-longest-2023-10-15",
+   "date": "2023-10-15",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran 26.2 miles, a new longest run",
+   "detail": "Previous longest: 18.01 mi",
+   "stats": {
+    "distance_mi": 26.2,
+    "duration_s": 15492
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-longest-2023-09-17",
+   "date": "2023-09-17",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran 18.01 miles, a new longest run",
+   "detail": "Previous longest: 15.62 mi",
+   "stats": {
+    "distance_mi": 18.01,
+    "duration_s": 10590
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-miles-100",
+   "date": "2023-08-29",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Passed 100 miles run",
+   "detail": "Since Jul 29, 2023",
+   "stats": {
+    "total_mi": 100
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-best-month-2023-08",
+   "date": "2023-08-29",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran 85 miles in August 2023, a best month",
+   "detail": "15 runs",
+   "stats": {
+    "distance_mi": 84.6,
+    "runs": 15
+   },
+   "source": "garmin+strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-longest-2023-08-20",
+   "date": "2023-08-20",
+   "interest": "running",
+   "kind": "pr",
+   "title": "Ran 15.62 miles, a new longest run",
+   "detail": "Previous longest: 13.11 mi",
+   "stats": {
+    "distance_mi": 15.62,
+    "duration_s": 9942
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "run-count-1",
+   "date": "2023-07-29",
+   "interest": "running",
+   "kind": "milestone",
+   "title": "Logged a first run",
+   "detail": "13.11 mi that day",
+   "stats": {
+    "runs": 1
+   },
+   "source": "strava",
+   "url": "https://max-kaufman.com/#health"
+  },
+  {
+   "id": "lived-syracuse-2023-07",
+   "date": "2023-07-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved back to Syracuse",
+   "detail": "Syracuse, New York, until May 2024",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Syracuse",
+    "region": "New York"
+   }
+  },
+  {
+   "id": "game-peak-chess-2023-07",
+   "date": "2023-07-01",
+   "interest": "gaming",
+   "kind": "pr",
+   "title": "Hit a Chess peak of 1198",
+   "detail": "Rapid · Jul 2023",
+   "url": "https://max-kaufman.com/#gaming",
+   "date_precision": "month"
+  },
+  {
+   "id": "lived-madrid-2023-05",
+   "date": "2023-05-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Madrid",
+   "detail": "Madrid, Spain, until Jul 2023",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Madrid",
+    "region": "Spain"
+   }
+  },
+  {
+   "id": "lift-count-1",
+   "date": "2022-08-22",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a first lifting session",
+   "detail": "Push day, 37 min",
+   "stats": {
+    "sessions": 1
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting"
+  },
+  {
+   "id": "lift-bench-135",
+   "date": "2022-08-01",
+   "interest": "lifting",
+   "kind": "milestone",
+   "title": "Logged a first bench press: 135 lb",
+   "stats": {
+    "weight_lb": 135
+   },
+   "source": "hevy",
+   "url": "https://max-kaufman.com/#lifting",
+   "date_precision": "month"
+  },
+  {
+   "id": "lived-syracuse-2021-08",
+   "date": "2021-08-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Syracuse",
+   "detail": "Syracuse, New York, until May 2023",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Syracuse",
+    "region": "New York"
+   }
+  },
+  {
+   "id": "lived-needham-2020-07",
+   "date": "2020-07-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved back to Needham",
+   "detail": "Needham, Massachusetts, until Aug 2021",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Needham",
+    "region": "Massachusetts"
+   }
+  },
+  {
+   "id": "lived-utah-2019-07",
+   "date": "2019-07-01",
+   "interest": "places",
+   "kind": "new_place",
+   "title": "Moved to Utah",
+   "detail": "Utah, until Jul 2020",
+   "url": "https://max-kaufman.com/#lived",
+   "date_precision": "month",
+   "place": {
+    "city": "Utah",
+    "region": "USA"
+   }
+  }
+ ]
+}
