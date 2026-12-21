@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Make your feed.json · friends feed</title>
+<meta name="description" content="Build your friends-feed feed.json from Letterboxd, Goodreads, Hevy, Strava and Spotify exports, in your browser.">
+<link rel="stylesheet" href="style.css">
+<style>
+  .step { margin-bottom: 18px; }
+  .step > h2 { display: flex; gap: 10px; align-items: baseline; }
+  .step > h2 .n { color: var(--accent); font-size: 15px; font-weight: 800; }
+  .lede { color: var(--muted); margin: 0 0 14px; font-size: 15px; }
+  .field { display: grid; gap: 4px; margin-bottom: 12px; font-size: 14px; font-weight: 600; }
+  .field small { font-weight: 400; color: var(--muted); }
+  .field input { font: inherit; font-weight: 400; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--bg); color: var(--ink); }
+  .field input:invalid:not(:placeholder-shown) { border-color: var(--accent); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+  .drop { border: 2px dashed var(--line); border-radius: var(--radius); padding: 26px 16px; text-align: center; color: var(--muted);
+    cursor: pointer; transition: border-color .15s, background .15s; }
+  .drop.over { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
+  .drop b { color: var(--ink); }
+  .files { list-style: none; padding: 0; margin: 12px 0 0; font-size: 14px; }
+  .files li { padding: 6px 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 8px; }
+  .files .ok { color: var(--ink); font-weight: 600; }
+  .files .bad { color: var(--accent); font-weight: 600; }
+  .supported { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .supported li { margin: 2px 0; }
+  .notes { font-size: 13px; color: var(--muted); margin: 10px 0 0; padding-left: 18px; }
+  .pick { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-top: 1px solid var(--line); cursor: pointer; }
+  .pick:first-of-type { border-top: 0; }
+  .pick input { margin-top: 4px; width: 17px; height: 17px; accent-color: var(--accent); flex: none; }
+  .pick .t { font-weight: 650; }
+  .pick .s { font-size: 13px; color: var(--muted); }
+  .group-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 14px 0 4px; }
+  .group-head h4 { margin: 0; font-size: 14px; }
+  .linkbtn { background: none; border: 0; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 2px 4px; }
+  .count { font-size: 13px; color: var(--muted); }
+  pre.out { max-height: 320px; overflow: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px; font-size: 12px; white-space: pre-wrap; word-break: break-word; }
+  .check { font-size: 14px; margin: 10px 0; }
+  .check .err { color: var(--accent); }
+  .check ul { margin: 6px 0; padding-left: 18px; }
+  .privacy { font-size: 13px; color: var(--muted); }
+  .step[hidden] { display: none; }
+  ol.how { padding-left: 20px; font-size: 15px; } ol.how li { margin: 6px 0; }
+  code { font-size: 13px; background: var(--bg); padding: 1px 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">friends feed <span class="beta">prototype</span></a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="index.html">Feed</a>
+    <a href="builder.html" class="on" aria-current="page">Make your feed</a>
+  </nav>
+</header>
+<main>
+  <p class="lede">No personal site? Build your <code>feed.json</code> from data exports. Everything runs in this
+    page: your files are read by your browser and never uploaded anywhere.</p>
+
+  <section class="card step" id="step-person">
+    <h2><span class="n">1</span> About you</h2>
+    <div class="two">
+      <label class="field">Name <input id="name" autocomplete="name" placeholder="Ava Smith" required></label>
+      <label class="field">Handle <small>lowercase letters, digits, dashes</small>
+        <input id="handle" placeholder="ava" pattern="[a-z0-9\-]+" required autocapitalize="off" spellcheck="false"></label>
+    </div>
+    <div class="two">
+      <label class="field">Tagline <small>optional</small> <input id="tagline" placeholder="Runner, reader, film nerd"></label>
+      <label class="field">City <small>optional, city level only</small> <input id="city" placeholder="Chicago"></label>
+    </div>
+  </section>
+
+  <section class="card step" id="step-files">
+    <h2><span class="n">2</span> Add your exports</h2>
+    <div class="drop" id="drop" tabindex="0" role="button" aria-describedby="supported">
+      <b>Drop files or folders here</b>, or click to pick files.<br>
+      <span class="count">Unzip exports first. Nothing leaves your computer.</span>
+    </div>
+    <input type="file" id="picker" multiple accept=".csv,.json,text/csv,application/json" hidden>
+    <ul class="files" id="fileList"></ul>
+    <ul class="notes" id="notes"></ul>
+    <details class="supported" id="supported">
+      <summary>Supported files and where to get them</summary>
+      <ul id="supportedList"></ul>
+    </details>
+  </section>
+
+  <section class="card step" id="step-preview" hidden>
+    <h2><span class="n">3</span> Choose what to share</h2>
+    <p class="privacy">Only ticked items go into your feed, and anyone with its URL can read it. Sensitive things
+      (like sleep) start unticked. Notes, workout descriptions, activity names and review text are never included.</p>
+    <h3>Interests</h3>
+    <div id="interests"></div>
+    <h3>Taste lists</h3>
+    <div id="taste"></div>
+    <h3>Moments <span class="count" id="momentCount"></span></h3>
+    <div id="moments"></div>
+  </section>
+
+  <section class="card step" id="step-download" hidden>
+    <h2><span class="n">4</span> Get your feed.json</h2>
+    <div class="check" id="check" aria-live="polite"></div>
+    <div class="row" style="justify-content:flex-start">
+      <button class="btn" id="download" type="button">Download feed.json</button>
+      <button class="btn ghost" id="copy" type="button">Copy to clipboard</button>
+    </div>
+    <details style="margin-top:12px"><summary class="count">Show the JSON</summary><pre class="out" id="out"></pre></details>
+  </section>
+
+  <section class="card step" id="step-host">
+    <h2><span class="n">5</span> Put it online</h2>
+    <ol class="how">
+      <li><b>GitHub Gist (easiest):</b> go to <a href="https://gist.github.com" rel="noopener">gist.github.com</a>, name the
+        file <code>feed.json</code>, paste (or drag the downloaded file in), and create a <b>public</b> gist.
+        Click <b>Raw</b> and copy the URL. Remove the long commit hash so it always points at the latest version:
+        <code>https://gist.githubusercontent.com/&lt;you&gt;/&lt;gist-id&gt;/raw/feed.json</code>. Send that URL to Max.</li>
+      <li><b>Or just send the file to Max</b> and he will host it for you.</li>
+      <li>To update later, export again, rebuild here, and replace the gist's contents (the URL stays the same).</li>
+    </ol>
+  </section>
+</main>
+<footer class="foot"><span>Runs entirely in your browser. No uploads, no tracking.</span><a href="index.html">Back to the feed</a></footer>
+<div class="toast" id="toast" hidden></div>
+<script src="builder.js" type="module"></script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 {
   "name": "friends-feed",
   "private": true,
+  "type": "module",
   "description": "Phase 1 prototype: friends' interest feeds combined into one feed with matching",
   "scripts": {
     "test": "node --test \"tests/*.test.mjs\"",

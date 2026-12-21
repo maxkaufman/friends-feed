@@ -23,6 +23,7 @@ friends.json ──> scripts/sync.mjs ──> feeds/<handle>.json + feeds/index.
 - `match.js`: the matching logic, a pure function (30% shared interests, 30% how close your numbers are,
   40% shared taste).
 - `scripts/add-friend.mjs`: `node scripts/add-friend.mjs <feed-url>` validates a feed, adds it to `friends.json` and syncs.
+- `builder.html` + `importers/`: a page where friends without a site build their feed.json from Letterboxd, Goodreads, Hevy, Strava or Spotify exports, entirely in the browser. `importers/feedcheck.js` mirrors `scripts/validate.mjs` for the browser (a test keeps them in sync).
 - `docs/FEED_FORMAT.md`: the feed.json format. `docs/ONBOARDING.md`: how a friend joins.
 
 ## Run locally
