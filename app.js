@@ -70,6 +70,12 @@ async function load() {
       .sort((a, b) => b.date.localeCompare(a.date));
     state.people.push(p); state.byHandle[p.handle] = p;
   });
+  state.joinPrompt = await fetch('docs/ONBOARDING.md').then(r => r.ok ? r.text() : '').then(md => {
+    const block = md.match(/```text\n([\s\S]*?)```/);
+    const base = new URL('.', location.href).href;
+    return block ? block[1].replaceAll('<FORMAT_URL>', base + 'docs/FEED_FORMAT.md')
+      .replace('download `scripts/validate.mjs` from the same friends-feed repo as the spec', `download ${base}scripts/validate.mjs`) : '';
+  }).catch(() => '');
   if (!state.byHandle[state.me]) state.me = state.people.find(p => !p.demo)?.handle || state.people[0]?.handle;
 }
 
@@ -81,7 +87,7 @@ function viewFeed() {
   if (state.filter.interest) ms = ms.filter(m => m.interest === state.filter.interest);
   if (state.filter.person) ms = ms.filter(m => m.who.handle === state.filter.person);
   ms.sort((a, b) => b.date.localeCompare(a.date) || a.who.handle.localeCompare(b.who.handle));
-  const chip = (type, val, text) => `<button class="chip${state.filter[type] === val ? ' on' : ''}" data-f="${type}" data-v="${esc(val ?? '')}">${text}</button>`;
+  const chip = (type, val, text) => `<button class="chip${state.filter[type] === val ? ' on' : ''}" aria-pressed="${state.filter[type] === val}" data-f="${type}" data-v="${esc(val ?? '')}">${text}</button>`;
   return `
     <div class="chips">${chip('interest', null, 'Everything')}${interestsInUse.map(i => chip('interest', i, label(i).join(' '))).join('')}</div>
     ${people.length > 1 ? `<div class="chips">${chip('person', null, 'Everyone')}${people.map(p => chip('person', p.handle, esc(p.person.name))).join('')}</div>` : ''}
@@ -101,13 +107,27 @@ function momentCard(m, opts = {}) {
   </div></article>`;
 }
 
+function viewJoin() {
+  return `<h2>Join the feed</h2>
+    <p class="detail">Everyone publishes one file, <code>feed.json</code>, and this page turns it into moments, a profile and matches. Pick whichever fits you.</p>
+    <div class="card"><div class="title">1. I have a personal site</div>
+      <p class="detail">Paste this into a Claude Code session in your site's repo. It builds and publishes your feed.json.</p>
+      <div class="row" style="justify-content:flex-start"><button class="btn" data-copy-prompt ${state.joinPrompt ? '' : 'disabled'}>Copy the prompt</button></div>
+      <details><summary class="detail">Show the prompt</summary><pre class="prompt">${esc(state.joinPrompt)}</pre></details></div>
+    <div class="card"><div class="title">2. No site: build it from your exports</div>
+      <p class="detail">Drop in your Letterboxd, Goodreads, Hevy, Strava or Spotify export files. Everything stays in your browser.</p>
+      <div class="row" style="justify-content:flex-start"><a class="btn" href="builder.html">Open the feed builder</a></div></div>
+    <div class="card"><div class="title">3. Send it to Max</div>
+      <p class="detail">Text Max the link to your feed.json (or the file itself). Only publish what you're happy to be public: city-level places, no heart rate, no addresses.</p></div>`;
+}
+
 function viewPeople() {
   return `<h2>People</h2>${visible().map(p => `
     <a class="card match" href="#/p/${esc(p.handle)}">${avatar(p, false, false)}
       <div><div class="title">${esc(p.person.name)} ${p.demo ? '<span class="demo-badge">demo</span>' : ''}</div>
         <div class="detail">${Object.keys(p.interests).map(i => label(i)[0]).join(' ')} · ${p.moments.length} moments</div></div>
       <span class="detail">›</span></a>`).join('')}
-    <p class="detail">Want in? See <a href="docs/ONBOARDING.md">how to join</a>.</p>`;
+    <p class="detail">Want in? <a href="#/join">Here's how to join</a>.</p>`;
 }
 
 function viewPerson(handle) {
@@ -148,7 +168,7 @@ function viewMatches() {
         <div class="pair">${avatar(me, false, false)}${avatar(p, false, false)}</div>
         <div><div class="title">${esc(me.person.name)} & ${esc(p.person.name)}</div>
           <div class="detail">${esc(m.reasons[0]?.text || 'Not much in common yet')}</div></div>
-        <div class="score">${m.score}%</div></a>`).join('') || '<p class="empty">Add a friend to see matches.</p>'}`;
+        <div class="score" aria-label="${m.score} percent match">${m.score}%</div></a>`).join('') || '<p class="empty">Add a friend to see matches.</p>'}`;
 }
 
 function viewMatch(a, b) {
@@ -189,12 +209,12 @@ function viewRecap() {
 // ---------- router ----------
 function render() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
-  const tab = { '': 'feed', people: 'people', p: 'people', matches: 'matches', m: 'matches', recap: 'recap' }[parts[0]] || 'feed';
-  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
+  const tab = { '': 'feed', people: 'people', p: 'people', matches: 'matches', m: 'matches', recap: 'recap', join: 'join' }[parts[0]] || 'feed';
+  document.querySelectorAll('.tabs a').forEach(a => { a.classList.toggle('on', a.dataset.tab === tab); a.toggleAttribute('aria-current', a.dataset.tab === tab); });
   const app = document.getElementById('app');
   app.innerHTML = parts[0] === 'people' ? viewPeople() : parts[0] === 'p' ? viewPerson(parts[1])
     : parts[0] === 'matches' ? viewMatches() : parts[0] === 'm' ? viewMatch(parts[1], parts[2])
-    : parts[0] === 'recap' ? viewRecap() : viewFeed();
+    : parts[0] === 'recap' ? viewRecap() : parts[0] === 'join' ? viewJoin() : viewFeed();
   document.getElementById('synced').textContent = state.synced ? `Feeds synced ${new Date(state.synced).toLocaleString()}` : '';
 }
 
@@ -207,6 +227,10 @@ document.addEventListener('click', async e => {
     const [a, b] = img.dataset.shareImg.split('/'); const A = state.byHandle[a], B = state.byHandle[b];
     const how = await shareCanvas(matchImage(A, B, matchPeople(A, B)), `match-${a}-${b}.png`, `${A.person.name} & ${B.person.name}`);
     if (how === 'downloaded') toast('Image saved'); return;
+  }
+  if (e.target.closest('[data-copy-prompt]')) {
+    try { await navigator.clipboard.writeText(state.joinPrompt); toast('Prompt copied'); } catch { prompt('Copy this:', state.joinPrompt); }
+    return;
   }
   if (e.target.closest('[data-share-recap]')) {
     const r = recapData();

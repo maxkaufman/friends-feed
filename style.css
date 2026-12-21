@@ -80,3 +80,12 @@ select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid 
 .recap-person li { margin: 3px 0; }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg);
   padding: 10px 16px; border-radius: 10px; font-weight: 600; }
+
+/* Keyboard focus and reduced motion */
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.prompt { white-space: pre-wrap; font-size: 12.5px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; max-height: 340px; overflow: auto; }
+details summary { cursor: pointer; margin-top: 10px; }
+code { font-size: .92em; background: var(--bg); padding: 1px 5px; border-radius: 5px; border: 1px solid var(--line); }
