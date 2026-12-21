@@ -1,0 +1,17 @@
+{
+ "synced": "2026-12-21T03:44:17.948Z",
+ "friends": [
+  {
+   "handle": "demo-ava",
+   "file": "feeds/demo-ava.json",
+   "demo": true,
+   "source": "local"
+  },
+  {
+   "handle": "demo-sam",
+   "file": "feeds/demo-sam.json",
+   "demo": true,
+   "source": "local"
+  }
+ ]
+}

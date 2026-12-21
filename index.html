@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Friends feed</title>
+<meta name="description" content="Friends' runs, lifts, films, games and travels in one feed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">friends feed <span class="beta">prototype</span></a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-tab="feed">Feed</a>
+    <a href="#/people" data-tab="people">People</a>
+    <a href="#/matches" data-tab="matches">Matches</a>
+    <a href="#/recap" data-tab="recap">Recap</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite"><p class="empty">Loading feeds…</p></main>
+<footer class="foot">
+  <span id="synced"></span>
+  <label class="demo-toggle"><input type="checkbox" id="showDemo"> show demo friends</label>
+</footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

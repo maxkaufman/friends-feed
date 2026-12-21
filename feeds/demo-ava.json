@@ -1,0 +1,698 @@
+{
+  "version": "0.1",
+  "person": {
+    "handle": "demo-ava",
+    "name": "Ava (demo)",
+    "tagline": "Demo data, not a real person. Runner, film nerd, reader.",
+    "home_city": "Chicago"
+  },
+  "updated": "2026-12-19",
+  "interests": {
+    "running": {
+      "label": "Running",
+      "source": "strava",
+      "since": "2021-04-03",
+      "stats": {
+        "mile_pr_s": 370,
+        "5k_pr_s": 1395,
+        "10k_pr_s": 2950,
+        "half_pr_s": 6720,
+        "miles_last_90d": 148.6,
+        "runs_last_90d": 38,
+        "longest_run_mi": 14.2
+      },
+      "highlights": [
+        "Half marathon 1:52:00 (Oct 11, 2026)",
+        "Mile 6:10 (Aug 22, 2026)"
+      ]
+    },
+    "films": {
+      "label": "Films",
+      "source": "letterboxd",
+      "since": "2019-01-01",
+      "stats": {
+        "count_this_year": 118,
+        "count_all_time": 1243
+      },
+      "highlights": [
+        "118 films in 2026",
+        "Most watched director: Celine Song"
+      ]
+    },
+    "books": {
+      "label": "Books",
+      "source": "goodreads",
+      "since": "2020-01-01",
+      "stats": {
+        "count_this_year": 31,
+        "count_all_time": 212
+      },
+      "highlights": [
+        "31 books in 2026"
+      ]
+    },
+    "gaming": {
+      "label": "Gaming",
+      "source": "steam",
+      "stats": {
+        "hours_last_90d": 22,
+        "games_played": 9
+      },
+      "highlights": [
+        "Casual Rocket League, Gold 3 on a good day"
+      ]
+    },
+    "travel": {
+      "label": "Travel",
+      "source": "manual",
+      "stats": {
+        "countries": 14,
+        "cities": 37,
+        "us_states": 22
+      },
+      "highlights": [
+        "Lived in Madrid for a year",
+        "First trip to Japan in 2026"
+      ]
+    }
+  },
+  "taste": {
+    "films": [
+      {
+        "title": "Past Lives",
+        "year": 2023,
+        "rating": 5
+      },
+      {
+        "title": "Perfect Days",
+        "year": 2023,
+        "rating": 4.5
+      },
+      {
+        "title": "Aftersun",
+        "year": 2022,
+        "rating": 4.5
+      },
+      {
+        "title": "Dune: Part Two",
+        "year": 2024,
+        "rating": 4
+      },
+      {
+        "title": "Anatomy of a Fall",
+        "year": 2023,
+        "rating": 4
+      },
+      {
+        "title": "Lost in Translation",
+        "year": 2003,
+        "rating": 4.5
+      },
+      {
+        "title": "Spirited Away",
+        "year": 2001,
+        "rating": 5
+      },
+      {
+        "title": "Challengers",
+        "year": 2024,
+        "rating": 3.5
+      }
+    ],
+    "books": [
+      {
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "rating": 5
+      },
+      {
+        "title": "Tomorrow, and Tomorrow, and Tomorrow",
+        "author": "Gabrielle Zevin",
+        "rating": 4.5
+      },
+      {
+        "title": "What I Talk About When I Talk About Running",
+        "author": "Haruki Murakami",
+        "rating": 4
+      },
+      {
+        "title": "Born to Run",
+        "author": "Christopher McDougall",
+        "rating": 4
+      },
+      {
+        "title": "Klara and the Sun",
+        "author": "Kazuo Ishiguro",
+        "rating": 4
+      },
+      {
+        "title": "The Shadow of the Wind",
+        "author": "Carlos Ruiz Zafon",
+        "rating": 4.5
+      }
+    ],
+    "music": [
+      {
+        "artist": "Fred again.."
+      },
+      {
+        "artist": "Phoebe Bridgers"
+      },
+      {
+        "artist": "Rosalia"
+      },
+      {
+        "artist": "Bon Iver"
+      }
+    ],
+    "games": [
+      {
+        "title": "Rocket League",
+        "hours": 85
+      },
+      {
+        "title": "Stardew Valley",
+        "hours": 140
+      },
+      {
+        "title": "Hades",
+        "hours": 38
+      }
+    ],
+    "places": [
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "kind": "lived"
+      },
+      {
+        "city": "Chicago",
+        "country": "United States",
+        "kind": "lived"
+      },
+      {
+        "city": "Tokyo",
+        "country": "Japan",
+        "kind": "visited"
+      },
+      {
+        "city": "Kyoto",
+        "country": "Japan",
+        "kind": "visited"
+      },
+      {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "kind": "visited"
+      },
+      {
+        "city": "Barcelona",
+        "country": "Spain",
+        "kind": "visited"
+      },
+      {
+        "city": "Mexico City",
+        "country": "Mexico",
+        "kind": "visited"
+      }
+    ],
+    "food": [
+      {
+        "name": "Lou Malnati's",
+        "city": "Chicago",
+        "rank": 1
+      },
+      {
+        "name": "Casa Lucio",
+        "city": "Madrid",
+        "rank": 2
+      }
+    ]
+  },
+  "moments": [
+    {
+      "id": "ava-running-recap-2026-12-14-wrapped-up-a-150-mile-fall-block",
+      "date": "2026-12-14",
+      "interest": "running",
+      "kind": "recap",
+      "title": "Wrapped up a 150-mile fall block",
+      "detail": "Sep to mid-Dec, mostly easy miles",
+      "stats": {
+        "miles": 148.6,
+        "runs": 38
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-films-milestone-2026-12-07-logged-film-1-240-on-letterboxd",
+      "date": "2026-12-07",
+      "interest": "films",
+      "kind": "milestone",
+      "title": "Logged film #1,240 on Letterboxd",
+      "detail": "Fallen Leaves (2023)",
+      "stats": {
+        "count": 1240
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-books-log-2026-11-29-finished-klara-and-the-sun",
+      "date": "2026-11-29",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished Klara and the Sun",
+      "detail": "4 stars",
+      "stats": {
+        "rating": 4
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-running-streak-2026-11-22-hit-a-30-day-running-streak",
+      "date": "2026-11-22",
+      "interest": "running",
+      "kind": "streak",
+      "title": "Hit a 30-day running streak",
+      "detail": "At least a mile every day since Oct 24",
+      "stats": {
+        "days": 30
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-gaming-activity-2026-11-15-won-a-rocket-league-2v2-tournament",
+      "date": "2026-11-15",
+      "interest": "gaming",
+      "kind": "activity",
+      "title": "Won a Rocket League 2v2 tournament",
+      "detail": "Gold division, still counts",
+      "source": "steam"
+    },
+    {
+      "id": "ava-films-log-2026-11-08-watched-perfect-days",
+      "date": "2026-11-08",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Perfect Days",
+      "detail": "4.5 stars, rewatch",
+      "stats": {
+        "rating": 4.5
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-running-activity-2026-11-01-ran-14-2-miles-along-the-lakefront",
+      "date": "2026-11-01",
+      "interest": "running",
+      "kind": "activity",
+      "title": "Ran 14.2 miles along the lakefront",
+      "detail": "Longest run ever",
+      "stats": {
+        "distance_mi": 14.2,
+        "time_s": 8340
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-running-pr-2026-10-11-ran-a-1-52-00-half-marathon",
+      "date": "2026-10-11",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 1:52:00 half marathon",
+      "detail": "Chicago Half, 4 min PR",
+      "stats": {
+        "time_s": 6720
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-books-log-2026-10-02-finished-tomorrow-and-tomorrow-and-tomor",
+      "date": "2026-10-02",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished Tomorrow, and Tomorrow, and Tomorrow",
+      "detail": "4.5 stars",
+      "stats": {
+        "rating": 4.5
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-films-log-2026-09-20-watched-lost-in-translation-before-tokyo",
+      "date": "2026-09-20",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Lost in Translation before Tokyo",
+      "detail": "4.5 stars",
+      "stats": {
+        "rating": 4.5
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-travel-new_place-2026-09-14-first-time-in-kyoto",
+      "date": "2026-09-14",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Kyoto",
+      "detail": "Two days of temples and running along the Kamo river",
+      "source": "manual"
+    },
+    {
+      "id": "ava-running-activity-2026-09-09-ran-around-the-imperial-palace-in-tokyo",
+      "date": "2026-09-09",
+      "interest": "running",
+      "kind": "activity",
+      "title": "Ran around the Imperial Palace in Tokyo",
+      "detail": "5 km loop, jet lagged",
+      "stats": {
+        "distance_mi": 3.1
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-travel-new_place-2026-09-08-first-time-in-tokyo",
+      "date": "2026-09-08",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Tokyo",
+      "detail": "Country #14",
+      "stats": {
+        "countries": 14
+      },
+      "source": "manual"
+    },
+    {
+      "id": "ava-running-pr-2026-08-22-ran-a-6-10-mile",
+      "date": "2026-08-22",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 6:10 mile",
+      "detail": "Track night, 8 seconds off the old PR",
+      "stats": {
+        "time_s": 370
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-running-milestone-2026-08-03-passed-1-000-lifetime-miles-on-strava",
+      "date": "2026-08-03",
+      "interest": "running",
+      "kind": "milestone",
+      "title": "Passed 1,000 lifetime miles on Strava",
+      "stats": {
+        "miles": 1000
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-films-log-2026-07-19-watched-spirited-away-in-theaters",
+      "date": "2026-07-19",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Spirited Away in theaters",
+      "detail": "5 stars, 25th anniversary screening",
+      "stats": {
+        "rating": 5
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-running-pr-2026-07-05-ran-a-23-15-5k",
+      "date": "2026-07-05",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 23:15 5K",
+      "detail": "Fourth of July race",
+      "stats": {
+        "time_s": 1395
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-books-log-2026-06-21-finished-what-i-talk-about-when-i-talk-a",
+      "date": "2026-06-21",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished What I Talk About When I Talk About Running",
+      "detail": "4 stars",
+      "stats": {
+        "rating": 4
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-running-pr-2026-06-07-ran-a-49-10-10k",
+      "date": "2026-06-07",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 49:10 10K",
+      "stats": {
+        "time_s": 2950
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-gaming-milestone-2026-05-24-reached-gold-3-in-rocket-league-2v2",
+      "date": "2026-05-24",
+      "interest": "gaming",
+      "kind": "milestone",
+      "title": "Reached Gold 3 in Rocket League 2v2",
+      "source": "steam"
+    },
+    {
+      "id": "ava-films-recap-2026-05-10-watched-40-films-so-far-this-year",
+      "date": "2026-05-10",
+      "interest": "films",
+      "kind": "recap",
+      "title": "Watched 40 films so far this year",
+      "stats": {
+        "count": 40
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-travel-new_place-2026-04-18-first-time-in-mexico-city",
+      "date": "2026-04-18",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Mexico City",
+      "detail": "Tacos al pastor every night",
+      "source": "manual"
+    },
+    {
+      "id": "ava-running-streak-2026-04-04-ran-12-weeks-in-a-row-with-20-miles",
+      "date": "2026-04-04",
+      "interest": "running",
+      "kind": "streak",
+      "title": "Ran 12 weeks in a row with 20+ miles",
+      "stats": {
+        "weeks": 12
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-books-log-2026-03-15-finished-project-hail-mary",
+      "date": "2026-03-15",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished Project Hail Mary",
+      "detail": "5 stars, cried twice",
+      "stats": {
+        "rating": 5
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-films-log-2026-02-28-watched-past-lives-for-the-third-time",
+      "date": "2026-02-28",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Past Lives for the third time",
+      "detail": "5 stars",
+      "stats": {
+        "rating": 5
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-running-activity-2026-02-01-ran-10-miles-in-the-snow",
+      "date": "2026-02-01",
+      "interest": "running",
+      "kind": "activity",
+      "title": "Ran 10 miles in the snow",
+      "detail": "18F, no regrets",
+      "stats": {
+        "distance_mi": 10
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-books-recap-2026-01-04-read-28-books-in-2025",
+      "date": "2026-01-04",
+      "interest": "books",
+      "kind": "recap",
+      "title": "Read 28 books in 2025",
+      "stats": {
+        "count": 28
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-films-recap-2026-01-02-watched-132-films-in-2025",
+      "date": "2026-01-02",
+      "interest": "films",
+      "kind": "recap",
+      "title": "Watched 132 films in 2025",
+      "detail": "Top film: Perfect Days",
+      "stats": {
+        "count": 132
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-running-recap-2025-12-31-ran-812-miles-in-2025",
+      "date": "2025-12-31",
+      "interest": "running",
+      "kind": "recap",
+      "title": "Ran 812 miles in 2025",
+      "stats": {
+        "miles": 812
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-running-pr-2025-11-09-ran-a-1-56-05-half-marathon",
+      "date": "2025-11-09",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 1:56:05 half marathon",
+      "detail": "Hot Chocolate 15K turned half",
+      "stats": {
+        "time_s": 6965
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-running-activity-2025-10-12-cheered-and-paced-a-friend-at-the-chicag",
+      "date": "2025-10-12",
+      "interest": "running",
+      "kind": "activity",
+      "title": "Cheered and paced a friend at the Chicago Marathon",
+      "detail": "Miles 18 to 24",
+      "stats": {
+        "distance_mi": 6
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-books-log-2025-09-06-finished-the-shadow-of-the-wind",
+      "date": "2025-09-06",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished The Shadow of the Wind",
+      "detail": "Reread in Spanish",
+      "stats": {
+        "rating": 4.5
+      },
+      "source": "goodreads"
+    },
+    {
+      "id": "ava-running-pr-2025-08-16-ran-a-6-18-mile",
+      "date": "2025-08-16",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 6:18 mile",
+      "stats": {
+        "time_s": 378
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-travel-new_place-2025-07-20-first-time-in-lisbon",
+      "date": "2025-07-20",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Lisbon",
+      "detail": "Weekend trip from Madrid",
+      "source": "manual"
+    },
+    {
+      "id": "ava-travel-milestone-2025-06-30-finished-a-year-living-in-madrid",
+      "date": "2025-06-30",
+      "interest": "travel",
+      "kind": "milestone",
+      "title": "Finished a year living in Madrid",
+      "detail": "Back to Chicago in July",
+      "source": "manual"
+    },
+    {
+      "id": "ava-running-activity-2025-06-14-ran-the-casa-de-campo-loop-one-last-time",
+      "date": "2025-06-14",
+      "interest": "running",
+      "kind": "activity",
+      "title": "Ran the Casa de Campo loop one last time",
+      "detail": "Madrid farewell run",
+      "stats": {
+        "distance_mi": 8.4
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-films-log-2025-05-03-watched-anatomy-of-a-fall",
+      "date": "2025-05-03",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Anatomy of a Fall",
+      "detail": "4 stars",
+      "stats": {
+        "rating": 4
+      },
+      "source": "letterboxd"
+    },
+    {
+      "id": "ava-running-pr-2025-04-13-ran-a-23-48-5k",
+      "date": "2025-04-13",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 23:48 5K",
+      "detail": "Carrera in Retiro park",
+      "stats": {
+        "time_s": 1428
+      },
+      "source": "strava"
+    },
+    {
+      "id": "ava-travel-new_place-2025-03-22-first-time-in-barcelona",
+      "date": "2025-03-22",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Barcelona",
+      "source": "manual"
+    },
+    {
+      "id": "ava-gaming-log-2025-02-09-finished-hades",
+      "date": "2025-02-09",
+      "interest": "gaming",
+      "kind": "log",
+      "title": "Finished Hades",
+      "detail": "38 hours, finally beat Hades himself",
+      "stats": {
+        "hours": 38
+      },
+      "source": "steam"
+    },
+    {
+      "id": "ava-films-log-2025-01-18-watched-aftersun",
+      "date": "2025-01-18",
+      "interest": "films",
+      "kind": "log",
+      "title": "Watched Aftersun",
+      "detail": "4.5 stars, wrecked",
+      "stats": {
+        "rating": 4.5
+      },
+      "source": "letterboxd"
+    }
+  ]
+}

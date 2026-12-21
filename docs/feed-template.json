@@ -1,0 +1,46 @@
+{
+  "version": "0.1",
+  "person": {
+    "handle": "your-name",
+    "name": "Your Name",
+    "tagline": "Runner, reader, occasional gamer",
+    "home_city": "New York"
+  },
+  "updated": "2026-12-20",
+  "interests": {
+    "running": {
+      "label": "Running",
+      "source": "strava",
+      "stats": { "5k_pr_s": 1500, "half_pr_s": 7200 },
+      "highlights": ["First half marathon in 2026"]
+    },
+    "books": {
+      "label": "Books",
+      "source": "goodreads",
+      "stats": { "count_this_year": 12 }
+    }
+  },
+  "taste": {
+    "books": [{ "title": "Project Hail Mary", "author": "Andy Weir", "rating": 5 }],
+    "places": [{ "city": "New York", "country": "United States", "kind": "lived" }]
+  },
+  "moments": [
+    {
+      "id": "run-pr-half-2026-10-11",
+      "date": "2026-10-11",
+      "interest": "running",
+      "kind": "pr",
+      "title": "Ran a 2:00:00 half marathon",
+      "detail": "First one!",
+      "stats": { "time_s": 7200 }
+    },
+    {
+      "id": "book-2026-11-02-project-hail-mary",
+      "date": "2026-11-02",
+      "interest": "books",
+      "kind": "log",
+      "title": "Finished Project Hail Mary",
+      "detail": "5 stars"
+    }
+  ]
+}

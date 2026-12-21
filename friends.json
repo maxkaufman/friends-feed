@@ -1,0 +1,7 @@
+{
+  "friends": [
+    { "handle": "max", "url": "https://max-kaufman.com/feed.json" },
+    { "handle": "demo-ava", "file": "feeds/demo-ava.json", "demo": true },
+    { "handle": "demo-sam", "file": "feeds/demo-sam.json", "demo": true }
+  ]
+}

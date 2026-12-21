@@ -1,0 +1,612 @@
+{
+  "version": "0.1",
+  "person": {
+    "handle": "demo-sam",
+    "name": "Sam (demo)",
+    "tagline": "Demo data, not a real person. Lifter, gamer, night owl.",
+    "home_city": "Austin"
+  },
+  "updated": "2026-12-20",
+  "interests": {
+    "lifting": {
+      "label": "Lifting",
+      "source": "hevy",
+      "since": "2020-09-01",
+      "stats": {
+        "bench_1rm_lb": 285,
+        "squat_1rm_lb": 385,
+        "deadlift_1rm_lb": 455,
+        "pullups_max": 17,
+        "sessions_last_90d": 52
+      },
+      "highlights": [
+        "Bench 285 (Nov 18, 2026)",
+        "1,000 lb total (Jun 2026)"
+      ]
+    },
+    "gaming": {
+      "label": "Gaming",
+      "source": "steam",
+      "stats": {
+        "hours_last_90d": 164,
+        "games_played": 41
+      },
+      "highlights": [
+        "600 hours of Rocket League",
+        "Elden Ring all bosses"
+      ]
+    },
+    "sleep": {
+      "label": "Sleep",
+      "source": "oura",
+      "stats": {
+        "avg_sleep_min_90d": 412,
+        "avg_bedtime": "01:20",
+        "avg_score_90d": 74
+      },
+      "highlights": [
+        "Bedtime is a suggestion"
+      ]
+    },
+    "cycling": {
+      "label": "Cycling",
+      "source": "strava",
+      "since": "2024-03-10",
+      "stats": {
+        "miles_last_90d": 286.5,
+        "rides_last_90d": 19,
+        "longest_ride_mi": 64.2
+      },
+      "highlights": [
+        "First metric century (Apr 2026)"
+      ]
+    },
+    "travel": {
+      "label": "Travel",
+      "source": "manual",
+      "stats": {
+        "countries": 6,
+        "cities": 15,
+        "us_states": 19
+      }
+    }
+  },
+  "taste": {
+    "films": [
+      {
+        "title": "Dune: Part Two",
+        "year": 2024,
+        "rating": 5
+      },
+      {
+        "title": "John Wick: Chapter 4",
+        "year": 2023,
+        "rating": 4
+      },
+      {
+        "title": "Spirited Away",
+        "year": 2001,
+        "rating": 4.5
+      },
+      {
+        "title": "Pumping Iron",
+        "year": 1977,
+        "rating": 4
+      }
+    ],
+    "books": [
+      {
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "rating": 4.5
+      },
+      {
+        "title": "Can't Hurt Me",
+        "author": "David Goggins",
+        "rating": 4
+      }
+    ],
+    "music": [
+      {
+        "artist": "Fred again.."
+      },
+      {
+        "artist": "Kendrick Lamar"
+      },
+      {
+        "artist": "Daft Punk"
+      }
+    ],
+    "games": [
+      {
+        "title": "Rocket League",
+        "hours": 600
+      },
+      {
+        "title": "Elden Ring",
+        "hours": 210
+      },
+      {
+        "title": "Baldur's Gate 3",
+        "hours": 145
+      },
+      {
+        "title": "Hades",
+        "hours": 60
+      },
+      {
+        "title": "Counter-Strike 2",
+        "hours": 180
+      }
+    ],
+    "places": [
+      {
+        "city": "Austin",
+        "country": "United States",
+        "kind": "lived"
+      },
+      {
+        "city": "Houston",
+        "country": "United States",
+        "kind": "lived"
+      },
+      {
+        "city": "Madrid",
+        "country": "Spain",
+        "kind": "visited"
+      },
+      {
+        "city": "Mexico City",
+        "country": "Mexico",
+        "kind": "visited"
+      },
+      {
+        "city": "Toronto",
+        "country": "Canada",
+        "kind": "visited"
+      }
+    ],
+    "food": [
+      {
+        "name": "Franklin Barbecue",
+        "city": "Austin",
+        "rank": 1
+      },
+      {
+        "name": "El Huequito",
+        "city": "Mexico City",
+        "rank": 2
+      }
+    ]
+  },
+  "moments": [
+    {
+      "id": "sam-gaming-milestone-2026-12-18-passed-600-hours-in-rocket-league",
+      "date": "2026-12-18",
+      "interest": "gaming",
+      "kind": "milestone",
+      "title": "Passed 600 hours in Rocket League",
+      "detail": "Champion 1 in 2v2",
+      "stats": {
+        "hours": 600
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-sleep-recap-2026-12-12-averaged-a-1-20am-bedtime-this-quarter",
+      "date": "2026-12-12",
+      "interest": "sleep",
+      "kind": "recap",
+      "title": "Averaged a 1:20am bedtime this quarter",
+      "detail": "Working on it. Not really.",
+      "stats": {
+        "avg_bedtime_min_after_midnight": 80,
+        "avg_sleep_min": 412
+      },
+      "source": "oura"
+    },
+    {
+      "id": "sam-lifting-streak-2026-12-06-lifted-4x-a-week-for-12-weeks-straight",
+      "date": "2026-12-06",
+      "interest": "lifting",
+      "kind": "streak",
+      "title": "Lifted 4x a week for 12 weeks straight",
+      "stats": {
+        "weeks": 12
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-log-2026-11-30-finished-baldur-s-gate-3-second-run",
+      "date": "2026-11-30",
+      "interest": "gaming",
+      "kind": "log",
+      "title": "Finished Baldur's Gate 3 (second run)",
+      "detail": "Dark Urge, 145 hours total",
+      "stats": {
+        "hours": 145
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-lifting-pr-2026-11-18-benched-285",
+      "date": "2026-11-18",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Benched 285",
+      "detail": "10 lb bench PR",
+      "stats": {
+        "weight_lb": 285,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-cycling-activity-2026-11-02-rode-64-miles-in-the-hill-country",
+      "date": "2026-11-02",
+      "interest": "cycling",
+      "kind": "activity",
+      "title": "Rode 64 miles in the Hill Country",
+      "detail": "Longest ride yet",
+      "stats": {
+        "distance_mi": 64.2,
+        "time_s": 15120
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-lifting-pr-2026-10-24-deadlifted-455",
+      "date": "2026-10-24",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Deadlifted 455",
+      "stats": {
+        "weight_lb": 455,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-pr-2026-10-10-reached-champion-1-in-rocket-league-2v2",
+      "date": "2026-10-10",
+      "interest": "gaming",
+      "kind": "pr",
+      "title": "Reached Champion 1 in Rocket League 2v2",
+      "detail": "Highest rank ever",
+      "source": "steam"
+    },
+    {
+      "id": "sam-sleep-streak-2026-09-27-slept-7-hours-five-nights-in-a-row",
+      "date": "2026-09-27",
+      "interest": "sleep",
+      "kind": "streak",
+      "title": "Slept 7+ hours five nights in a row",
+      "detail": "A personal first",
+      "stats": {
+        "nights": 5
+      },
+      "source": "oura"
+    },
+    {
+      "id": "sam-lifting-milestone-2026-09-13-logged-workout-500-in-hevy",
+      "date": "2026-09-13",
+      "interest": "lifting",
+      "kind": "milestone",
+      "title": "Logged workout #500 in Hevy",
+      "stats": {
+        "count": 500
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-cycling-milestone-2026-08-30-passed-2-000-lifetime-miles-on-the-bike",
+      "date": "2026-08-30",
+      "interest": "cycling",
+      "kind": "milestone",
+      "title": "Passed 2,000 lifetime miles on the bike",
+      "stats": {
+        "miles": 2000
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-cycling-activity-2026-08-17-rode-a-rental-bike-through-madrid-rio-pa",
+      "date": "2026-08-17",
+      "interest": "cycling",
+      "kind": "activity",
+      "title": "Rode a rental bike through Madrid Rio park",
+      "stats": {
+        "distance_mi": 12.5
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-travel-new_place-2026-08-15-first-time-in-madrid",
+      "date": "2026-08-15",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Madrid",
+      "detail": "Visiting a friend, ate jamon daily",
+      "source": "manual"
+    },
+    {
+      "id": "sam-lifting-pr-2026-07-26-squatted-385",
+      "date": "2026-07-26",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Squatted 385",
+      "stats": {
+        "weight_lb": 385,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-log-2026-07-11-beat-the-shadow-of-the-erdtree-dlc",
+      "date": "2026-07-11",
+      "interest": "gaming",
+      "kind": "log",
+      "title": "Beat the Shadow of the Erdtree DLC",
+      "detail": "Elden Ring at 210 hours",
+      "stats": {
+        "hours": 210
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-lifting-milestone-2026-06-20-hit-a-1-000-lb-total",
+      "date": "2026-06-20",
+      "interest": "lifting",
+      "kind": "milestone",
+      "title": "Hit a 1,000 lb total",
+      "detail": "Squat 365 + bench 275 + deadlift 440 = 1,080",
+      "stats": {
+        "total_lb": 1080
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-lifting-pr-2026-06-06-did-17-strict-pull-ups",
+      "date": "2026-06-06",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Did 17 strict pull-ups",
+      "stats": {
+        "reps": 17
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-activity-2026-05-23-played-9-hours-of-rocket-league-in-one-s",
+      "date": "2026-05-23",
+      "interest": "gaming",
+      "kind": "activity",
+      "title": "Played 9 hours of Rocket League in one sitting",
+      "detail": "Do not recommend",
+      "stats": {
+        "hours": 9
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-cycling-pr-2026-04-25-rode-a-first-metric-century",
+      "date": "2026-04-25",
+      "interest": "cycling",
+      "kind": "pr",
+      "title": "Rode a first metric century",
+      "detail": "62.4 miles",
+      "stats": {
+        "distance_mi": 62.4
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-sleep-recap-2026-04-12-worst-sleep-month-on-record-march",
+      "date": "2026-04-12",
+      "interest": "sleep",
+      "kind": "recap",
+      "title": "Worst sleep month on record: March",
+      "detail": "Elden Ring DLC prep",
+      "stats": {
+        "avg_sleep_min": 371
+      },
+      "source": "oura"
+    },
+    {
+      "id": "sam-lifting-pr-2026-03-28-benched-275",
+      "date": "2026-03-28",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Benched 275",
+      "stats": {
+        "weight_lb": 275,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-travel-new_place-2026-03-14-first-time-in-mexico-city",
+      "date": "2026-03-14",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Mexico City",
+      "detail": "Spring break, tacos and Lucha Libre",
+      "source": "manual"
+    },
+    {
+      "id": "sam-gaming-milestone-2026-02-21-passed-500-hours-in-rocket-league",
+      "date": "2026-02-21",
+      "interest": "gaming",
+      "kind": "milestone",
+      "title": "Passed 500 hours in Rocket League",
+      "stats": {
+        "hours": 500
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-lifting-activity-2026-02-07-hit-30-000-lb-of-volume-in-one-leg-day",
+      "date": "2026-02-07",
+      "interest": "lifting",
+      "kind": "activity",
+      "title": "Hit 30,000 lb of volume in one leg day",
+      "stats": {
+        "volume_lb": 30000
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-lifting-recap-2026-01-10-logged-190-workouts-in-2025",
+      "date": "2026-01-10",
+      "interest": "lifting",
+      "kind": "recap",
+      "title": "Logged 190 workouts in 2025",
+      "stats": {
+        "count": 190
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-recap-2026-01-03-played-720-hours-of-games-in-2025",
+      "date": "2026-01-03",
+      "interest": "gaming",
+      "kind": "recap",
+      "title": "Played 720 hours of games in 2025",
+      "detail": "Mostly Rocket League",
+      "stats": {
+        "hours": 720
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-cycling-recap-2025-12-20-rode-1-150-miles-in-2025",
+      "date": "2025-12-20",
+      "interest": "cycling",
+      "kind": "recap",
+      "title": "Rode 1,150 miles in 2025",
+      "stats": {
+        "miles": 1150
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-lifting-pr-2025-11-29-deadlifted-435",
+      "date": "2025-11-29",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Deadlifted 435",
+      "stats": {
+        "weight_lb": 435,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-log-2025-11-08-finished-hades",
+      "date": "2025-11-08",
+      "interest": "gaming",
+      "kind": "log",
+      "title": "Finished Hades",
+      "detail": "Took 60 hours to see the true ending",
+      "stats": {
+        "hours": 60
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-lifting-pr-2025-10-18-benched-265",
+      "date": "2025-10-18",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Benched 265",
+      "stats": {
+        "weight_lb": 265,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-cycling-activity-2025-09-20-rode-45-miles-to-lake-travis-and-back",
+      "date": "2025-09-20",
+      "interest": "cycling",
+      "kind": "activity",
+      "title": "Rode 45 miles to Lake Travis and back",
+      "stats": {
+        "distance_mi": 45
+      },
+      "source": "strava"
+    },
+    {
+      "id": "sam-travel-new_place-2025-08-09-first-time-in-toronto",
+      "date": "2025-08-09",
+      "interest": "travel",
+      "kind": "new_place",
+      "title": "First time in Toronto",
+      "source": "manual"
+    },
+    {
+      "id": "sam-gaming-pr-2025-07-12-reached-diamond-3-in-rocket-league",
+      "date": "2025-07-12",
+      "interest": "gaming",
+      "kind": "pr",
+      "title": "Reached Diamond 3 in Rocket League",
+      "source": "steam"
+    },
+    {
+      "id": "sam-lifting-streak-2025-06-01-did-not-miss-a-planned-workout-for-8-wee",
+      "date": "2025-06-01",
+      "interest": "lifting",
+      "kind": "streak",
+      "title": "Did not miss a planned workout for 8 weeks",
+      "stats": {
+        "weeks": 8
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-lifting-pr-2025-04-19-squatted-365",
+      "date": "2025-04-19",
+      "interest": "lifting",
+      "kind": "pr",
+      "title": "Squatted 365",
+      "stats": {
+        "weight_lb": 365,
+        "reps": 1
+      },
+      "source": "hevy"
+    },
+    {
+      "id": "sam-gaming-log-2025-03-08-finished-elden-ring",
+      "date": "2025-03-08",
+      "interest": "gaming",
+      "kind": "log",
+      "title": "Finished Elden Ring",
+      "detail": "Every boss, 150 hours",
+      "stats": {
+        "hours": 150
+      },
+      "source": "steam"
+    },
+    {
+      "id": "sam-sleep-activity-2025-02-15-fell-asleep-before-11pm-for-once",
+      "date": "2025-02-15",
+      "interest": "sleep",
+      "kind": "activity",
+      "title": "Fell asleep before 11pm for once",
+      "detail": "Oura score 91",
+      "stats": {
+        "score": 91
+      },
+      "source": "oura"
+    },
+    {
+      "id": "sam-cycling-milestone-2025-01-11-bought-a-gravel-bike",
+      "date": "2025-01-11",
+      "interest": "cycling",
+      "kind": "milestone",
+      "title": "Bought a gravel bike",
+      "detail": "Named it Torrent",
+      "source": "manual"
+    }
+  ]
+}
