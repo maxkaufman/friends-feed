@@ -1,5 +1,7 @@
 # friends feed (prototype)
 
+Live: https://maxkaufman.github.io/friends-feed/
+
 Phase 1 of a social app where your profile builds itself from your interests and data.
 Each friend publishes one `feed.json` on their own site; this page combines them into:
 
@@ -43,6 +45,6 @@ Then open http://localhost:8010.
 1. They publish a `feed.json` (see `docs/ONBOARDING.md`).
 2. Check it: `node scripts/validate.mjs https://their-site.com/feed.json`
 3. Add `{ "handle": "their-handle", "url": "https://their-site.com/feed.json" }` to `friends.json` and push.
-   The sync job runs on that push and every hour after.
+   The sync-and-deploy job runs on that push and every hour after.
 
 Demo friends (`demo: true`) can be hidden with the checkbox at the bottom of the page.
